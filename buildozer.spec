@@ -1,8 +1,8 @@
 # buildozer.spec
 [app]
-title = CS2 Mobile Prototype
-package.name = cs2mobile
-package.domain = org.example.cs2mobile
+title = gemini strike
+package.name = gs1
+package.domain = org.example.gsmobile
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas,json
 version = 0.1.0
